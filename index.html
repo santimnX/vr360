@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proyecto Técnico - Recorrido 360</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<div id="asistente">
+    <div id="chatbox">
+        <div class="chat-header">
+            <img src="img/asistente.png" class="avatar">
+            <span>Don Bosco</span>
+        </div>
+        <div class="chat-body">
+            <p id="mensaje">Hola soy tu guía del recorrido.</p>
+        </div>
+    </div>
+    <button id="chat-toggle">💬</button>
+</div>
+
+<header class="navbar">
+<div class="nav-container">
+
+<div class="brand">
+<img src="img/Logo.png" class="logo_colegio">
+<span class="nombre-colegio">Unidad Educativa Técnico Salesiano</span>
+</div>
+
+<nav>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#objetivo">Nuestro Objetivo</a></li>
+<li><a href="#lugares">Instalaciones</a></li>
+<li><a href="#ubicacion">Ubicación</a></li>
+<li><a href="#recorrido">Recorrido 360°</a></li>
+<li><a href="#musica">Música</a></li>
+</ul>
+</nav>
+
+</div>
+</header>
+
+<section id="inicio" class="seccion">
+<h1>Bienvenidos al Proyecto de Recorrido Virtual del Técnico</h1>
+<p>Este proyecto permite conocer las instalaciones mediante tecnología 360°.</p>
+</section>
+
+<section id="objetivo" class="seccion">
+<h2>Nuestro Objetivo</h2>
+<p>Mostrar los espacios del colegio de forma moderna e interactiva.</p>
+</section>
+
+<section id="lugares" class="seccion">
+<h2>Instalaciones del Colegio</h2>
+<div class="grid">
+<div class="card">Pista BMX</div>
+<div class="card">Bloques Académicos</div>
+<div class="card">Piscina</div>
+<div class="card">Templo</div>
+<div class="card">DECE</div>
+<div class="card">Canchas</div>
+<div class="card">Polideportivo</div>
+<div class="card">Coliseo</div>
+</div>
+</section>
+
+<section id="ubicacion" class="seccion">
+<h2>Ubicación del Colegio</h2>
+
+<div class="mapa">
+<iframe src="https://www.google.com/maps?q=Unidad+Educativa+Tecnico+Salesiano+Cuenca&output=embed"></iframe>
+</div>
+
+<h3 class="subtitulo">Mapa interno</h3>
+
+<div class="mapa-interno">
+<img src="img/mapa.png">
+</div>
+</section>
+
+<section id="recorrido" class="seccion">
+<h2>Recorrido Virtual 360°</h2>
+
+<div class="iframe-wrapper">
+<iframe id="visor360" src="https://app.lapentor.com/sphere/recorrido-360-uets"></iframe>
+<button class="fullscreen-btn" onclick="toggleFull()">⛶</button>
+</div>
+
+</section>
+
+<section id="musica" class="seccion">
+<h2>Música Institucional</h2>
+
+<div class="player">
+<p id="track-name">Himno del Colegio</p>
+
+<audio id="audio-player"></audio>
+
+<div class="controls">
+<button onclick="prevTrack()">⏮</button>
+<button id="play-btn" onclick="togglePlay()">▶</button>
+<button onclick="nextTrack()">⏭</button>
+</div>
+</div>
+
+</section>
+
+<a href="#inicio" class="btn-top">↑</a>
+
+<script src="js/asistente.js"></script>
+
+</body>
+</html>
